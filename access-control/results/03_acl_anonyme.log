@@ -1,0 +1,6 @@
+capteur-temp: Success
+vanne-01: Success
+intrus: Not authorized
+[1] Connexion de l'intrus: BLOQUE
+[2] Espionnage avec #: BLOQUE
+[3] Fausse commande: BLOQUE

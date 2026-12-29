@@ -1,0 +1,6 @@
+capteur-temp: Success
+vanne-01: Success
+intrus: Success
+[1] Connexion de l'intrus: VULNERABLE
+[2] Espionnage avec #: VULNERABLE
+[3] Fausse commande: VULNERABLE

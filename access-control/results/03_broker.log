@@ -1,0 +1,82 @@
+mqtt-broker  | 1798551059: mosquitto version 2.0.18 starting
+mqtt-broker  | 1798551059: Config loaded from /mosquitto/config/mosquitto.conf.
+mqtt-broker  | 1798551059: Warning: File /mosquitto/config/acl has world readable permissions. Future versions will refuse to load this file.
+mqtt-broker  | To fix this, use `chmod 0700 /mosquitto/config/acl`.
+mqtt-broker  | 1798551059: Opening ipv4 listen socket on port 1883.
+mqtt-broker  | 1798551059: Opening ipv6 listen socket on port 1883.
+mqtt-broker  | 1798551059: mosquitto version 2.0.18 running
+mqtt-broker  | 1798551064: New connection from 172.18.0.3:44161 on port 1883.
+mqtt-broker  | 1798551064: New client connected from 172.18.0.3:44161 as capteur-temp (p2, c1, k60, u'capteur').
+mqtt-broker  | 1798551064: No will message specified.
+mqtt-broker  | 1798551064: Sending CONNACK to capteur-temp (0, 0)
+mqtt-broker  | 1798551065: New connection from 172.18.0.3:56345 on port 1883.
+mqtt-broker  | 1798551065: New client connected from 172.18.0.3:56345 as vanne-01 (p2, c1, k60, u'vanne').
+mqtt-broker  | 1798551065: No will message specified.
+mqtt-broker  | 1798551065: Sending CONNACK to vanne-01 (0, 0)
+mqtt-broker  | 1798551066: New connection from 172.18.0.3:37193 on port 1883.
+mqtt-broker  | 1798551066: New client connected from 172.18.0.3:37193 as superviseur (p2, c1, k60, u'superviseur').
+mqtt-broker  | 1798551066: No will message specified.
+mqtt-broker  | 1798551066: Sending CONNACK to superviseur (0, 0)
+mqtt-broker  | 1798551067: Received SUBSCRIBE from superviseur
+mqtt-broker  | 1798551067: 	usine/capteur/# (QoS 1)
+mqtt-broker  | 1798551067: superviseur 1 usine/capteur/#
+mqtt-broker  | 1798551067: Sending SUBACK to superviseur
+mqtt-broker  | 1798551067: Received SUBSCRIBE from vanne-01
+mqtt-broker  | 1798551067: 	usine/commande/vanne (QoS 1)
+mqtt-broker  | 1798551067: vanne-01 1 usine/commande/vanne
+mqtt-broker  | 1798551067: Sending SUBACK to vanne-01
+mqtt-broker  | 1798551068: Received PUBLISH from capteur-temp (d0, q1, r0, m1, 'usine/capteur/temperature', ... (4 bytes))
+mqtt-broker  | 1798551068: Sending PUBLISH to superviseur (d0, q1, r0, m1, 'usine/capteur/temperature', ... (4 bytes))
+mqtt-broker  | 1798551068: Sending PUBACK to capteur-temp (m1, rc0)
+mqtt-broker  | 1798551068: Received PUBLISH from superviseur (d0, q1, r0, m2, 'usine/commande/vanne', ... (6 bytes))
+mqtt-broker  | 1798551068: Sending PUBLISH to vanne-01 (d0, q1, r0, m1, 'usine/commande/vanne', ... (6 bytes))
+mqtt-broker  | 1798551068: Sending PUBACK to superviseur (m2, rc0)
+mqtt-broker  | 1798551068: Received PUBACK from superviseur (Mid: 1, RC:0)
+mqtt-broker  | 1798551068: Received PUBACK from vanne-01 (Mid: 1, RC:0)
+mqtt-broker  | 1798551069: Client superviseur closed its connection.
+mqtt-broker  | 1798551069: Client vanne-01 closed its connection.
+mqtt-broker  | 1798551069: Client capteur-temp closed its connection.
+mqtt-broker  | 1798551074: New connection from 172.18.0.3:54041 on port 1883.
+mqtt-broker  | 1798551074: New client connected from 172.18.0.3:54041 as capteur-temp (p2, c1, k60, u'capteur').
+mqtt-broker  | 1798551074: No will message specified.
+mqtt-broker  | 1798551074: Sending CONNACK to capteur-temp (0, 0)
+mqtt-broker  | 1798551075: New connection from 172.18.0.3:36639 on port 1883.
+mqtt-broker  | 1798551075: New client connected from 172.18.0.3:36639 as vanne-01 (p2, c1, k60, u'vanne').
+mqtt-broker  | 1798551075: No will message specified.
+mqtt-broker  | 1798551075: Sending CONNACK to vanne-01 (0, 0)
+mqtt-broker  | 1798551076: Received SUBSCRIBE from vanne-01
+mqtt-broker  | 1798551076: 	usine/commande/vanne (QoS 1)
+mqtt-broker  | 1798551076: vanne-01 1 usine/commande/vanne
+mqtt-broker  | 1798551076: Sending SUBACK to vanne-01
+mqtt-broker  | 1798551076: New connection from 172.18.0.3:54487 on port 1883.
+mqtt-broker  | 1798551076: Sending CONNACK to intrus (0, 5)
+mqtt-broker  | 1798551076: Client intrus disconnected, not authorised.
+mqtt-broker  | 1798551077: Client vanne-01 closed its connection.
+mqtt-broker  | 1798551077: Client capteur-temp closed its connection.
+mqtt-broker  | 1798551080: New connection from 172.18.0.3:43779 on port 1883.
+mqtt-broker  | 1798551080: New client connected from 172.18.0.3:43779 as capteur-temp (p2, c1, k60, u'capteur').
+mqtt-broker  | 1798551080: No will message specified.
+mqtt-broker  | 1798551080: Sending CONNACK to capteur-temp (0, 0)
+mqtt-broker  | 1798551081: New connection from 172.18.0.3:46573 on port 1883.
+mqtt-broker  | 1798551081: New client connected from 172.18.0.3:46573 as vanne-01 (p2, c1, k60, u'vanne').
+mqtt-broker  | 1798551081: No will message specified.
+mqtt-broker  | 1798551081: Sending CONNACK to vanne-01 (0, 0)
+mqtt-broker  | 1798551082: Received SUBSCRIBE from vanne-01
+mqtt-broker  | 1798551082: 	usine/commande/vanne (QoS 1)
+mqtt-broker  | 1798551082: vanne-01 1 usine/commande/vanne
+mqtt-broker  | 1798551082: Sending SUBACK to vanne-01
+mqtt-broker  | 1798551082: New connection from 172.18.0.3:45813 on port 1883.
+mqtt-broker  | 1798551082: New client connected from 172.18.0.3:45813 as intrus (p2, c1, k60, u'invite').
+mqtt-broker  | 1798551082: No will message specified.
+mqtt-broker  | 1798551082: Sending CONNACK to intrus (0, 0)
+mqtt-broker  | 1798551083: Received SUBSCRIBE from intrus
+mqtt-broker  | 1798551083: 	# (QoS 1)
+mqtt-broker  | 1798551083: intrus 1 #
+mqtt-broker  | 1798551083: Sending SUBACK to intrus
+mqtt-broker  | 1798551084: Received PUBLISH from capteur-temp (d0, q1, r0, m1, 'usine/capteur/temperature', ... (4 bytes))
+mqtt-broker  | 1798551084: Sending PUBACK to capteur-temp (m1, rc0)
+mqtt-broker  | 1798551085: Denied PUBLISH from intrus (d0, q1, r0, m2, 'usine/commande/vanne', ... (6 bytes))
+mqtt-broker  | 1798551085: Sending PUBACK to intrus (m2, rc135)
+mqtt-broker  | 1798551086: Client intrus closed its connection.
+mqtt-broker  | 1798551086: Client vanne-01 closed its connection.
+mqtt-broker  | 1798551086: Client capteur-temp closed its connection.

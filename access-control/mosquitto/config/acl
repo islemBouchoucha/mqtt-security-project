@@ -1,0 +1,12 @@
+user capteur
+topic write usine/capteur/temperature
+
+user vanne
+topic read usine/commande/vanne
+
+user superviseur
+topic read usine/capteur/#
+topic write usine/commande/vanne
+
+user invite
+topic read usine/public/#

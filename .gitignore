@@ -1,2 +1,13 @@
 .env
 **/mosquitto/config/passwd
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Experiment outputs
+results/
+
+# Local environment
+.env

@@ -1,0 +1,70 @@
+services:
+  broker:
+    image: eclipse-mosquitto:2.0.18
+    container_name: mqtt-broker
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:1883:1883"
+    cpus: 1.0
+    mem_limit: 1256m
+    volumes:
+      - ./broker/config/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+    networks:
+      - mqtt-lab-net
+
+  cadvisor:
+    image: gcr.io/cadvisor/cadvisor:v0.49.2
+    container_name: mqtt-cadvisor
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8081:8080"
+    privileged: true
+    devices:
+      - /dev/kmsg
+    volumes:
+      - /:/rootfs:ro
+      - /var/run:/var/run:ro
+      - /sys:/sys:ro
+      - /var/lib/docker:/var/lib/docker:ro
+      - /dev/disk:/dev/disk:ro
+    networks:
+      - mqtt-lab-net
+
+  prometheus:
+    image: prom/prometheus:v2.55.1
+    container_name: mqtt-prometheus
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:9090:9090"
+    volumes:
+      - ./monitoring/prometheus/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - prometheus-data:/prometheus
+    command:
+      - '--config.file=/etc/prometheus/prometheus.yml'
+      - '--storage.tsdb.path=/prometheus'
+    depends_on:
+      - cadvisor
+    networks:
+      - mqtt-lab-net
+
+  grafana:
+    image: grafana/grafana:11.4.0
+    container_name: mqtt-grafana
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3000:3000"
+    volumes:
+      - grafana-data:/var/lib/grafana
+    depends_on:
+      - prometheus
+    networks:
+      - mqtt-lab-net
+
+networks:
+  mqtt-lab-net:
+    name: mqtt-lab-net
+    driver: bridge
+
+volumes:
+  prometheus-data:
+  grafana-data:
